@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "customerName": "Ahmed Mohamed",
+    "description": "Develop e-commerce web application",
+    "status": "New",
+    "createdAt": "2024-01-15"
+  },
+  {
+    "id": 2,
+    "customerName": "Fatima Ali",
+    "description": "Design user interface for mobile application",
+    "status": "In Progress",
+    "createdAt": "2024-01-14"
+  },
+  {
+    "id": 3,
+    "customerName": "Mohamed Hassan",
+    "description": "Create content management system",
+    "status": "Done",
+    "createdAt": "2024-01-13"
+  },
+  {
+    "id": 4,
+    "customerName": "Sarah Ahmed",
+    "description": "Develop API for application",
+    "status": "In Progress",
+    "createdAt": "2024-01-12"
+  },
+  {
+    "id": 5,
+    "customerName": "Omar Youssef",
+    "description": "Quality assurance and testing",
+    "status": "New",
+    "createdAt": "2024-01-11"
+  },
+  {
+    "id": 6,
+    "customerName": "Nour Eldeen",
+    "description": "Database performance optimization",
+    "status": "Done",
+    "createdAt": "2024-01-10"
+  }
+]
